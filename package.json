@@ -1,0 +1,18 @@
+{
+  "name": "apex-x5k-airport-grand-prix",
+  "version": "1.0.0",
+  "description": "APEX FORGE // X5K AIRPORT GRAND PRIX — 5,000 HP Four-Car Formula Hyperprototype Airport Racing Game",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
